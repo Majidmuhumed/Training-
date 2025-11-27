@@ -1,0 +1,671 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Anybody:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+
+}
+
+body{
+   font-family: "Poppins", sans-serif;
+}
+
+.container{
+   
+    width: min(90%, 1120px); 
+margin-inline: auto;
+    
+} 
+img{
+  width: 100%;
+}
+
+header{
+    background-color: #1d1c1b;
+    height: 5rem;
+}
+
+.desktop-menu{
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.menus-link{
+    display: flex;
+    gap: 20px;
+    
+}
+.menus-link h1{
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.menus-link li{
+list-style: none;
+}
+
+.menus-link li a{
+    text-decoration: none;
+    color: white;
+    font-size: 0.8125rem;
+    font-weight: 500;
+
+}
+
+.menus-link li a:hover{
+    color: #ee664e;
+}
+    
+.hamburger{
+    display: none;
+}
+
+.mobile-menu{
+display: none;
+}
+
+.hero {
+     
+    height: calc(100vh -  4.5rem);
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),url('https://images.pexels.com/photos/1547248/pexels-photo-1547248.jpeg') center/ cover no-repeat; 
+    display: flex;
+}
+
+.hero .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+.hero h3{
+  font-size: 1.125rem;
+  color: white;
+  font-weight: 400;
+    text-transform: uppercase;
+}
+
+
+.hero h1 {
+    font-size: 5.25rem;
+    font-weight: 800;
+    color: white;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.btn1{
+  font-size: 0.8125rem;
+  font-weight: 400;
+  padding: 0.6875rem 1.0625rem;
+  transition: all 3s;
+
+}
+
+
+.btn {
+    
+    font-size: 1.25rem;
+    background-color: #e7211e;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #fafaf6;
+    color:black;
+}
+
+.btn2{
+  font-size: 0.9375rem;
+  font-weight: 400;
+  padding: 0.75rem 1.25rem;
+  transition: all 3s;
+  
+}
+.studio{
+   
+    margin-top: 8.75rem;
+    margin-bottom: 5rem;
+    text-align: center;
+    
+  }
+
+  .studio .content h1{
+   font-size: 1.75rem;
+   font-weight: 800;
+   text-transform: uppercase;
+   color: #232d39;
+
+  }
+  .studio .content img{
+    width: 2.8125rem;
+    height: 0.9375rem;
+  }
+
+  .studio .content p{
+    font-size: 0.875rem;
+    color: #7a7a7a;
+    
+
+  }
+
+  .container .info-box{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+     
+     margin-block: 6rem;
+    
+  }
+
+  .box{
+    display: flex;
+  
+  }
+   .box-img img{
+    width: 100px;
+    height: 100px;
+    margin: 0 1.875rem 0 0;
+  }
+
+  .box-text h4{
+  font-size: 1.1875rem;
+  font-weight: 600;
+  margin: 0 0 0.4375rem;
+  color: #232d39;
+  }
+
+  .box-text p{
+    font-size: 0.875rem;
+    color: #7a7a7a;
+  }
+
+  .box-text h3{
+    font-size: 0.8125rem;
+    margin: 0.4375rem 0 0;
+    color: #ee664e;
+    font-weight: 500;
+  }
+
+  .info-box1{
+    width: min( 98%, 1600px);
+    height: 379px;
+    padding: 7.5rem 0;
+    background: url("https://templatemo.com/templates/templatemo_548_training_studio/assets/images/cta-bg.jpg");
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+  text-align: center;
+  color: #ffffff;
+   
+  }
+
+  .info-box1 h1{
+    font-size: 2.25rem;
+    margin-bottom: 0.5rem;
+    
+    
+  }
+
+  .info-box1 p{
+    font-size: 1rem;
+    margin: 0.9375 0 1.5625rem;
+
+  }
+
+  .info-box1 .btn2{
+    font-size: 1rem;
+    margin-top: 1rem;
+  }
+
+ 
+.item {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 2.5rem;
+  
+  margin-bottom: 4rem;
+}
+
+
+.tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(36,41,46,0.06);
+  border: 1px solid rgba(0,0,0,0.04);
+  text-transform: capitalize;
+  cursor: pointer;
+  font-weight: 600;
+  color: #232d39;
+}
+
+.tab img {
+  width: 35px;
+  height: 35px;
+}
+
+.tab span{
+   font-family: "Poppins", sans-serif;
+   font-size: 1.1875rem;
+   font-weight: 600;
+}
+
+
+
+
+.view-all {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.9rem 1.25rem;
+  background: #ee664e;
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+
+.detail img {
+  width: 699.96px;
+  height: 297.25px;
+ 
+  border-radius: 8px;
+
+}
+
+.detail h2 {
+  margin-top: 0.5rem;
+  font-size: 1.25rem;
+  color: #232d39;
+  font-weight: 800;
+  text-transform: capitalize;
+}
+
+.detail p {
+  font-size: 0.875rem;
+  color: #7a7a7a;
+  margin: 0 0 1.75rem;
+
+}
+
+.studio1{
+  width: calc(99% 1688.75px); 
+   height: 1063.83px;
+   padding: 0 0 8.75rem;
+   background: url("https://templatemo.com/templates/templatemo_548_training_studio/assets/images/schedule-bg.jpg");
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+    
+}
+
+.studio1 .content {
+padding: 5.75rem ;
+
+ 
+}
+
+.studio1 .content h1{
+  color: white;
+  font-size: 1.75rem;
+}
+.studio1 .content p{
+  color: #ffffff;
+  font-size: 0.875rem;
+
+
+}
+
+.studio1 .item1{
+  margin-top: -8rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 0.5rem;
+  color: #ffffff;
+  
+  /* margin: 0 0.625rem 0 0; */
+}
+
+.studio1 .item1 h4{
+  font-size: 0.9375rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.studio1 .item1 h4:hover{
+  color: #ee664e;
+}
+.table{
+  margin-top: 4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.table table{
+
+  width: calc(99% 950px);
+ 
+    height: 501.25px;
+    color: #ffffff;
+    text-align: center;
+    
+}
+
+.table th{
+  padding: 1rem;
+  font-size: 0.8125rem;
+}
+
+.table td{
+  padding: 1rem;
+  font-size: 0.8125rem;
+}
+.main{
+  
+  display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    
+    padding: 0 1.875rem; 
+}
+.grid1{
+     width: 80%;
+   background: #ffffff;
+    padding: 1.25rem;  
+    
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+    
+}
+
+.main .grid1 img{
+   width: 209.98px;
+    height: 159.3px;
+    
+}
+
+.main .grid1 h5{
+  font-size: 0.8125rem;
+  color: #ee664e;
+  margin: 1.5625rem 0 0.625rem;
+  
+}
+
+.grid1 h3{
+  font-size: 1.1875rem;
+  margin: 0 0 1.125rem;
+  color: #232d39;
+  
+}
+
+.grid1 p{
+color: #7a7a7a;
+font-size: 0.775rem;
+margin: 0 0 1.25rem;
+
+}
+
+ 
+i{
+    margin-top: 1.5rem;
+    padding: 0 0.7rem;
+     color: rgba(10, 10, 10, 0.8);
+     cursor: pointer;
+    
+}
+i:hover{
+  color: #ee664e;
+}
+
+.map{
+  display: flex;
+  margin-top: 8rem;
+}
+
+
+
+.map .iframe1 iframe{
+  /* width: calc(99%, 700px); */
+  width: 700px;
+    height: 553px;
+}
+.map .from1{
+ /* width:calc(99%, 800px); */
+ width: 800px;
+    height: 553px;
+    background: url("https://templatemo.com/templates/templatemo_548_training_studio/assets/images/contact-bg.jpg");
+
+}
+ .form-section {
+  margin-top: 2rem;
+  width: 450px;
+  height: auto;
+  padding: 30px;
+  background-color: #ffffff;
+  margin-left: 6rem;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input, 
+.contact-form textarea {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-family: "Poppins", sans-serif;
+}
+
+.contact-form button {
+  background: #ed563b;
+  color: white;
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #c5452f;
+}
+
+.footer{
+    margin-top: 4rem;
+    text-align: center;
+    color: rgba(10, 10, 10, 0.7);
+
+    
+}
+
+
+@media(min-width:772px) and (max-width: 1000px){
+  .container{
+    width: calc(99% 772px);
+
+  }
+  .item{
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+
+
+@media(max-width: 768px){
+
+    .desktop-menu{
+        display: none;
+    }
+
+    header {
+        height: 0;
+    }
+ i {
+        z-index: 11111;
+    }
+
+    .hamburger {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+        background-color: #5f6ad4;
+        color: white;
+        /* padding: 15px; */
+        width: 50px;
+        height: 50px;
+        top: 2%;
+        right: 5%;
+        border-radius: 50%;
+        font-size: 2rem;
+    }
+
+    .mobile-menu {
+        display: flex;
+        justify-content: center;
+        position: fixed;
+        background-color: #2b2b2b;
+        inset: 0 0 0 0;
+        color: white;
+        transform: translateX(0%);
+        transition: transform 350ms ease-in-out;
+    }
+
+    .mobile-menu[data-visible="false"] {
+        transform: translateX(100%);
+    }
+
+    .hamburger i[data-visible="true"]{
+        display: block;
+    }
+
+    .hamburger i[data-visible="false"]{
+        display: none;
+    }
+
+    .mobile-menu .navigation {
+        margin-top: 5rem;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        gap: 2.5rem;
+        width: 100%;
+    }
+
+    .mobile-menu .navigation .menus-link {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+      
+    }
+
+    .mobile-menu h1 {
+        font-size: 2.3125rem;
+        font-weight: 700;
+        border-bottom: 1px solid white;
+        padding: 10px;
+        
+    }
+
+    .mobile-menu a {
+        color: white !important;
+    }
+
+
+
+    .hero{
+      height: auto;
+      padding: 6rem 0;
+      text-align: center;
+    }
+
+    .hero h1{
+      font-size: 2.5rem;
+    }
+
+    .container .info-box{
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+   
+    .item{
+      grid-template-columns: 1fr;
+    }
+
+    .detail img{
+      width: 100%;
+      height: auto;
+    }
+
+   
+    .main{
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    .grid1{
+      width: 100%;
+      height: auto;
+    }
+
+    .grid1 img{
+      width: 100%;
+      height: auto;
+    }
+
+  
+    .map{
+      display: block;
+      width: 100%;
+      margin-top: 4rem;
+    }
+
+    .map .iframe1 iframe{
+      width: 100%;
+      height: 350px;
+    }
+
+    .map .from1{
+      width: 100%;
+      background-size: cover;
+      height: auto;
+      padding: 2rem 0;
+    }
+
+    .form-section{
+      width: 90%;
+      background: white;
+      margin: 0 auto;
+      padding: 1.5rem;
+      border-radius: 6px;
+    }
+}
